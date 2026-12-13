@@ -1,4 +1,3 @@
-```markdown
 # GLPI 10.0.17 — Chained RCE
 
 Single-script exploit chain for GLPI 10.0.17, combining:
